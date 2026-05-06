@@ -63,3 +63,5 @@ end
 set @ann = '';
 call AddInventory2(10,-10,@ann);
 select @ann;
+call AddInventory2(10,10,@ann);
+select @ann;
